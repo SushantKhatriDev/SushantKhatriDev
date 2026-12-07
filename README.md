@@ -224,7 +224,7 @@ Low-level game mechanics, playable prototypes, and custom interactive environmen
 
 ## Focus & Workflow
 
-- **Environment:** Linux-first development on Fedora with `Git`, `Docker`, and terminal workflows.
+- **Environment:** Linux-first development with `Git`, `Docker`, and terminal workflows.
 - **Data & Storage:** Designing relational schemas and local/cloud storage across `SQL`, `PostgreSQL`, `MySQL`, and `SQLite`.
 - **Shipping Loop:** Prototype fast in `Python`, `TypeScript`, or `JavaScript`, then optimize performance-critical parts in `C`, `C++`, or `Rust`.
 
