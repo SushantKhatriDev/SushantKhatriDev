@@ -8,7 +8,7 @@
         fill: #FFFFFF;
       }
       .hero-sub {
-        font-size: 14px;
+        font-size: 13.5px;
         font-weight: 700;
         font-family: "Fira Code", Consolas, Monaco, monospace;
         letter-spacing: 2.2px;
@@ -20,10 +20,10 @@
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
         letter-spacing: 3px;
         fill: #FF8C3B;
-        opacity: 0.16;
+        opacity: 0.15;
       }
       .dream-line {
-        font-size: 14.5px;
+        font-size: 14px;
         font-weight: 600;
         font-family: "Fira Code", Consolas, Monaco, monospace;
         fill: #FFE8C2;
@@ -35,8 +35,8 @@
       .d-line-4 { animation: dreamCycle16 16s ease-in-out 12s infinite; }
 
       .wave-river-1 { animation: riverFlowLeft 14s linear infinite; }
-      .wave-river-2 { animation: riverFlowRight 10s linear infinite; }
-      .shimmer-bar { animation: riverFlowLeft 8s linear infinite; }
+      .wave-river-2 { animation: riverFlowRight 11s linear infinite; }
+      .shimmer-bar { animation: riverFlowLeft 9s linear infinite; }
 
       .dream-cloud { animation: floatCloud 4.6s ease-in-out infinite; }
       .firefly-drift-a { animation: driftEmberA 6.5s ease-in-out infinite; }
@@ -78,8 +78,8 @@
     </linearGradient>
 
     <radialGradient id="dreamAura" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#F75F1C" stop-opacity="0.28" />
-      <stop offset="65%" stop-color="#FF8C3B" stop-opacity="0.08" />
+      <stop offset="0%" stop-color="#F75F1C" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#FF8C3B" stop-opacity="0.06" />
       <stop offset="100%" stop-color="#070A12" stop-opacity="0" />
     </radialGradient>
 
@@ -111,7 +111,7 @@
     </linearGradient>
 
     <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
-      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#F75F1C" flood-opacity="0.45" />
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#F75F1C" flood-opacity="0.4" />
     </filter>
   </defs>
 
@@ -185,20 +185,20 @@
       <animate attributeName="cy" values="108;95;84" dur="3.9s" begin="2.5s" repeatCount="indefinite" />
     </circle>
 
-    <ellipse cx="445" cy="56" rx="245" ry="38" fill="url(#dreamAura)" />
-    <rect x="215" y="34" width="460" height="44" rx="22" fill="#0D1422" fill-opacity="0.92" stroke="#F75F1C" stroke-width="1.3" stroke-opacity="0.7" filter="url(#softGlow)" />
+    <ellipse cx="445" cy="56" rx="225" ry="30" fill="url(#dreamAura)" />
+    <rect x="215" y="34" width="460" height="44" rx="22" fill="#0D1422" fill-opacity="0.92" stroke="#F75F1C" stroke-width="1.3" stroke-opacity="0.7" />
 
     <text x="445" y="61" text-anchor="middle" class="dream-line d-line-1">
-      Games, AI Agents &amp; Models Builder 🚀
+      Rust · C++ · Python · TypeScript &amp; SQL
     </text>
     <text x="445" y="61" text-anchor="middle" class="dream-line d-line-2">
-      Systems, Web &amp; Interactive Worlds 🧠
+      Systems, Tooling &amp; Interactive Worlds
     </text>
     <text x="445" y="61" text-anchor="middle" class="dream-line d-line-3">
-      Software, Web &amp; Creator Studio 🎥
+      Open-Source &amp; Performance Engineering
     </text>
     <text x="445" y="61" text-anchor="middle" class="dream-line d-line-4">
-      C · C++ · Rust · Python · TypeScript &amp; SQL 🗄️
+      Builds, Benchmarks &amp; DevLogs
     </text>
   </g>
 
@@ -207,7 +207,7 @@
     Sushant Khatri
   </text>
   <text x="875" y="134" text-anchor="middle" class="hero-sub">
-    RUNEXEL · BUILDER &amp; CREATOR
+    RUNEXEL · SYSTEMS &amp; SOFTWARE BUILDER
   </text>
 
   
@@ -220,8 +220,8 @@
 
   
   <g class="wave-river-1" opacity="0.65">
-    <path d="M 0 176 Q 150 171 300 176 T 600 176 T 900 176 T 1200 176 T 1500 176 T 1800 176 T 2100 176 T 2400 176" stroke="url(#riverGlow)" stroke-width="1.4" fill="none" />
-    <path d="M 0 198 Q 200 192 400 198 T 800 198 T 1200 198 T 1600 198 T 2000 198 T 2400 198" stroke="#FF8C3B" stroke-width="1" stroke-opacity="0.35" fill="none" />
+    <path d="M 0 176 Q 150 171 300 176 T 600 176 Q 750 171 900 176 T 1200 176 Q 1350 171 1500 176 T 1800 176 Q 1950 171 2100 176 T 2400 176" stroke="url(#riverGlow)" stroke-width="1.4" fill="none" />
+    <path d="M 0 198 Q 200 192 400 198 T 800 198 Q 1000 192 1200 198 Q 1400 192 1600 198 T 2000 198 Q 2200 192 2400 198" stroke="#FF8C3B" stroke-width="1" stroke-opacity="0.35" fill="none" />
   </g>
 
   <g class="wave-river-2" opacity="0.5">
@@ -249,6 +249,6 @@
 
   
   <g class="shimmer-bar" opacity="0.7">
-    <path d="M 0 234 Q 300 228 600 234 T 1200 234 T 1800 234 T 2400 234" stroke="url(#riverGlow)" stroke-width="1.5" fill="none" />
+    <path d="M 0 234 Q 300 228 600 234 T 1200 234 Q 1500 228 1800 234 T 2400 234" stroke="url(#riverGlow)" stroke-width="1.5" fill="none" />
   </g>
 </svg>
