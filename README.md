@@ -103,8 +103,8 @@
 
 | Project / Contribution | What It Is | Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **horizon (OSS)** | Structure placement entity rotation & hanging entity parity fixes (`#20963`, `#20985`) | `Rust` | [View Commits →](https://github.com/SushantKhatriDev/horizon/commits?author=SushantKhatriDev) |
 | **lightcraft (OSS)** | Precomputed lowercase sort keys for 200k-photo catalog filename sorting (~8.8x faster query median, `#5074`) | `Rust` | [View PR →](https://github.com/storytold/lightcraft/pull/5074) |
+| **horizon (OSS)** | Structure placement entity rotation & hanging entity parity fixes (`#20963`, `#20985`) | `Rust` | [View Commits →](https://github.com/SushantKhatriDev/horizon/commits?author=SushantKhatriDev) |
 | **Interstellar Nav Deck** | Interactive web navigation deck, audio welcome gate, and live workspace launcher | `TypeScript` · `HTML/CSS` | [Live Demo →](https://SushantKhatriDev.github.io) |
 | **Runexel** | AI agent orchestration pipelines, LLM tooling, and developer utilities | `Python` · `TypeScript` · `PostgreSQL` | [GitHub Org →](https://github.com/Runexel) |
 | **Sutomiuxe** | Game prototypes, custom gameplay mechanics, and interactive environments | `C++` · `Rust` · `SQLite` | [GitHub Org →](https://github.com/Sutomiuxe) |
@@ -171,9 +171,6 @@ Engineering notes, benchmarks, and build logs.
   </a>
   <a href="LICENSE-CC-BY-SA-4.0.txt">
     <img src="https://img.shields.io/badge/Creative%20Media-CC%20BY--SA%204.0-FF8C3B?style=for-the-badge&logo=creativecommons&logoColor=white" alt="CC BY-SA 4.0 Creative License" />
-  </a>
-  <a href="https://sushantkhatri.pages.dev/">
-    <img src="https://komarev.com/ghpvc/?username=SushantKhatriDev&label=PROFILE+VIEWS&color=F75F1C&style=for-the-badge" alt="Profile Views" />
   </a>
 </p>
 
