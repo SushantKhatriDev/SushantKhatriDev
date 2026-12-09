@@ -3,9 +3,11 @@
 <img width="100%" src="banner.svg" alt="Sushant Khatri — Runexel · Systems & Software Builder" />
 
 <details>
-<summary><b>Interactive Focus &amp; Build Stream</b></summary>
+<summary><b>Interactive Focus Stream &amp; ASCII Card</b></summary>
 <br />
 <img src="typing.svg" alt="Systems, Rust & Performance | AI Tooling & Full-Stack Web | Interactive Worlds & DevLogs" width="100%" />
+<br /><br />
+<img src="avatar_ascii.svg" alt="Sushant Khatri ASCII Avatar" width="600" />
 </details>
 
 <br />
