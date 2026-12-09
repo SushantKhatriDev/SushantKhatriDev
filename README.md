@@ -3,33 +3,39 @@
 <img width="100%" src="banner.svg" alt="Sushant Khatri — Runexel · Systems & Software Builder" />
 
 <details>
-<summary><b>Interactive Focus Stream &amp; ASCII Card</b></summary>
+<summary><b>ASCII Portrait, Focus Stream &amp; Quick Spec</b></summary>
 <br />
+<img src="avatar_ascii.svg" alt="Sushant Khatri ASCII Avatar" width="600" />
+<br /><br />
 <img src="typing.svg" alt="Systems, Rust & Performance | AI Tooling & Full-Stack Web | Interactive Worlds & DevLogs" width="100%" />
 <br /><br />
-<img src="avatar_ascii.svg" alt="Sushant Khatri ASCII Avatar" width="600" />
+
+| Host / Handle | Primary Runtime | Focus Areas | Workspace |
+| :--- | :--- | :--- | :--- |
+| `sushant@runexel` | `Linux · Rust · C++` | Systems parity, catalog/query optimization, CLI & LLM tooling | [Builder Lab →](https://sushantkhatridev.pages.dev/) |
+
 </details>
 
 <br />
 
-**Software engineer and builder working across Rust systems, full-stack web apps, and interactive prototypes—documenting builds and open-source work in public.**
+**Systems and software engineer building in Rust, C++, TypeScript, and Python—focused on performance, developer tooling, interactive applications, and public open-source work.**
 
 <br />
 
 <p align="center">
-  <a href="https://sushantkhatri.pages.dev/" target="_blank">
+  <a href="https://sushantkhatri.pages.dev/">
     <img src="https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=vercel&logoColor=F75F1C" alt="Portfolio" />
   </a>
-  <a href="https://linkedin.com/in/sushantkhatridev" target="_blank">
+  <a href="https://linkedin.com/in/sushantkhatridev">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://youtube.com/@runexel" target="_blank">
+  <a href="https://youtube.com/@runexel">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
-  <a href="https://gitlab.com/SushantKhatri" target="_blank">
+  <a href="https://gitlab.com/SushantKhatri">
     <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
   </a>
-  <a href="https://sushantkhatridev.blogspot.com/" target="_blank">
+  <a href="https://sushantkhatridev.blogspot.com/">
     <img src="https://img.shields.io/badge/Dev_Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog" />
   </a>
 </p>
@@ -48,9 +54,9 @@
 
 ## About
 
-- **What I Build:** Performance-focused Rust and C++ systems components, Python/TypeScript tooling, and interactive web applications.
-- **How I Work:** Prototype quickly in TypeScript or Python, measure bottlenecks with reproducible benchmarks, and optimize hot paths in Rust or C++.
-- **Open-Source Focus:** Contributing bug fixes, test coverage, and catalog/query performance improvements across active Rust and web codebases.
+- **Core Focus:** Low-latency Rust and C++ components, Python/TypeScript tooling, relational data layers, and interactive web apps.
+- **Engineering Workflow:** Validate behavior early, profile and benchmark real workloads, and optimize hot paths where latency or throughput matters.
+- **Open-Source Impact:** Parity fixes, test coverage, and query/sort optimizations in active Rust codebases.
 - **Workspaces:** [Portfolio](https://sushantkhatri.pages.dev/) · [Builder Lab](https://sushantkhatridev.pages.dev/) · [Interstellar Nav Deck](https://SushantKhatriDev.github.io) · [GitLab](https://gitlab.com/groups/sushantkhatridev)
 
 ---
@@ -60,32 +66,34 @@
 <div align="center">
 
 <p align="center">
-  <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" alt="Rust" width="40" height="40"/></a>
+  <a href="https://www.rust-lang.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" alt="Rust" width="40" height="40"/></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/></a>
+  <a href="https://www.w3schools.com/cpp/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/></a>
+  <a href="https://www.cprogramming.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/></a>
+  <a href="https://www.python.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://nodejs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/></a>
+  <a href="https://nodejs.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/></a>
 </p>
 
 <p align="center">
-  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40"/></a>
+  <a href="https://www.postgresql.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40"/></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="40" height="40"/></a>
+  <a href="https://www.sqlite.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="40" height="40"/></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/></a>
+  <a href="https://www.linux.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/></a>
+  <a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/></a>
+  <a href="https://git-scm.com/"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/></a>
 </p>
 
-`Rust` · `C++` · `C` · `Python` · `TypeScript` · `Node.js` · `PostgreSQL` · `SQLite` · `Linux` · `Docker` · `Git`
+`Rust` · `C++` · `C` · `Python` · `TypeScript` · `Node.js`
+<br />
+`PostgreSQL` · `SQLite` · `Linux` · `Docker` · `Git`
 
 </div>
 
@@ -158,13 +166,13 @@ Engineering notes, benchmarks, and build logs.
 <div align="center">
 
 <p align="center">
-  <a href="LICENSE" target="_blank">
+  <a href="LICENSE">
     <img src="https://img.shields.io/badge/Code-GPL--3.0-F75F1C?style=for-the-badge&logo=gnu&logoColor=white" alt="GPL-3.0 Code License" />
   </a>
-  <a href="LICENSE-CC-BY-SA-4.0.txt" target="_blank">
+  <a href="LICENSE-CC-BY-SA-4.0.txt">
     <img src="https://img.shields.io/badge/Creative%20Media-CC%20BY--SA%204.0-FF8C3B?style=for-the-badge&logo=creativecommons&logoColor=white" alt="CC BY-SA 4.0 Creative License" />
   </a>
-  <a href="https://sushantkhatri.pages.dev/" target="_blank">
+  <a href="https://sushantkhatri.pages.dev/">
     <img src="https://komarev.com/ghpvc/?username=SushantKhatriDev&label=PROFILE+VIEWS&color=F75F1C&style=for-the-badge" alt="Profile Views" />
   </a>
 </p>
