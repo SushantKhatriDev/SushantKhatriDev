@@ -12,7 +12,7 @@
 
 | Host / Handle | Primary Runtime | Focus Areas | Workspace |
 | :--- | :--- | :--- | :--- |
-| `sushant@runexel` | `Linux · Rust · C++` | Systems parity, catalog/query optimization, CLI & LLM tooling | [Builder Lab →](https://sushantkhatridev.pages.dev/) |
+| `sushant@runexel` | `Linux · Rust · C++` | Systems parity, performance optimization, CLI & LLM tooling | [Builder Lab →](https://sushantkhatridev.pages.dev/) |
 
 </details>
 
@@ -56,7 +56,7 @@
 
 - **Core Focus:** Low-latency Rust and C++ components, Python/TypeScript tooling, relational data layers, and interactive web apps.
 - **Engineering Workflow:** Validate behavior early, profile and benchmark real workloads, and optimize hot paths where latency or throughput matters.
-- **Open-Source Impact:** Parity fixes, test coverage, and query/sort optimizations in active Rust codebases.
+- **Open-Source Impact:** Parity fixes, differential test coverage, and systems improvements in active Rust and C++ codebases.
 - **Workspaces:** [Portfolio](https://sushantkhatri.pages.dev/) · [Builder Lab](https://sushantkhatridev.pages.dev/) · [Interstellar Nav Deck](https://SushantKhatriDev.github.io) · [GitLab](https://gitlab.com/groups/sushantkhatridev)
 
 ---
@@ -103,8 +103,8 @@
 
 | Project / Contribution | What It Is | Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **lightcraft (OSS)** | Precomputed lowercase sort keys for 200k-photo catalog filename sorting (~8.8x faster query median, `#5074`) | `Rust` | [View PR →](https://github.com/storytold/lightcraft/pull/5074) |
 | **horizon (OSS)** | Structure placement entity rotation & hanging entity parity fixes (`#20963`, `#20985`) | `Rust` | [View Commits →](https://github.com/SushantKhatriDev/horizon/commits?author=SushantKhatriDev) |
+| **PrismLauncher Fork** | Custom fork of Prism Launcher for local offline play with automated cross-platform builds | `C++` · `CMake` | [View Repo →](https://github.com/SushantKhatriDev/PrismLauncher-offline-mode) |
 | **Interstellar Nav Deck** | Interactive web navigation deck, audio welcome gate, and live workspace launcher | `TypeScript` · `HTML/CSS` | [Live Demo →](https://SushantKhatriDev.github.io) |
 | **Runexel** | AI agent orchestration pipelines, LLM tooling, and developer utilities | `Python` · `TypeScript` · `PostgreSQL` | [GitHub Org →](https://github.com/Runexel) |
 | **Sutomiuxe** | Game prototypes, custom gameplay mechanics, and interactive environments | `C++` · `Rust` · `SQLite` | [GitHub Org →](https://github.com/Sutomiuxe) |
