@@ -1,14 +1,12 @@
 <div align="center">
 
-<img width="100%" src="banner.svg" alt="Sushant Khatri — Runexel · Software & Systems Builder" />
+<img width="100%" src="banner.svg" alt="Sushant Khatri — Runexel · Systems & Software Builder" />
 
-<p align="center">
-  <img src="avatar_ascii.svg" alt="Sushant Khatri ASCII Avatar" width="440" />
-</p>
-
-<p align="center">
-  <img src="typing.svg" alt="Systems, Rust & Performance | AI Tooling & Full-Stack Web | Interactive Worlds & DevLogs" width="100%" />
-</p>
+<details>
+<summary><b>Interactive Focus &amp; Build Stream</b></summary>
+<br />
+<img src="typing.svg" alt="Systems, Rust & Performance | AI Tooling & Full-Stack Web | Interactive Worlds & DevLogs" width="100%" />
+</details>
 
 <br />
 
@@ -121,7 +119,7 @@ Software builds, AI tooling, and code walkthroughs.
 ### Sutomiuxe
 Game dev logs, mechanics, and playable demos.
 
-[YouTube →](https://youtube.com/@sutolix)
+[YouTube →](https://youtube.com/@sutomiuxe)
 
 </td>
 <td width="25%" align="center" valign="top">
