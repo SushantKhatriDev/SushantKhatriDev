@@ -14,6 +14,10 @@
 | :--- | :--- | :--- | :--- |
 | `sushant@runexel` | `Linux · Rust · C++` | Systems parity, performance optimization, CLI & LLM tooling | [Builder Lab →](https://sushantkhatridev.pages.dev/) |
 
+<br />
+
+<sub><b>Featured Essay:</b> <a href="https://github.com/SushantKhatriDev/SushantKhatriDev/blob/main/citizenship-is-not-a-degree.md">Citizenship Is Not a Degree →</a></sub>
+
 </details>
 
 <br />
