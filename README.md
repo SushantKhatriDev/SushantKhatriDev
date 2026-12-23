@@ -16,7 +16,7 @@
 
 <br />
 
-<sub><b>Featured Essay:</b> <a href="https://github.com/SushantKhatriDev/SushantKhatriDev/blob/main/citizenship-is-not-a-degree.md">Citizenship Is Not a Degree →</a></sub>
+<sub><b>Featured Essay:</b> <a href="https://github.com/SushantKhatriDev/SushantKhatriDev/blob/main/citizenship-is-not-a-degree.md">Citizenship Is Not a Degree →</a> · <b>OSS Log:</b> <a href="https://github.com/SushantKhatriDev/SushantKhatriDev/blob/main/contributions.md">Open-Source Contributions →</a></sub>
 
 </details>
 
@@ -60,7 +60,7 @@
 
 - **Core Focus:** Low-latency Rust and C++ components, Python/TypeScript tooling, relational data layers, and interactive web apps.
 - **Engineering Workflow:** Validate behavior early, profile and benchmark real workloads, and optimize hot paths where latency or throughput matters.
-- **Open-Source Impact:** Parity fixes, differential test coverage, and systems improvements in active Rust and C++ codebases.
+- **Open-Source Impact:** Gameplay, worldgen, parity harness, and performance contributions in active Rust and C++ repositories (`horizon-rust/horizon`, `storytold/lightcraft`, `PrismLauncher-offline-mode`). Full notes in [`contributions.md`](contributions.md).
 - **Workspaces:** [Portfolio](https://sushantkhatri.pages.dev/) · [Builder Lab](https://sushantkhatridev.pages.dev/) · [Interstellar Nav Deck](https://SushantKhatriDev.github.io) · [GitLab](https://gitlab.com/groups/sushantkhatridev)
 
 ---
@@ -105,11 +105,12 @@
 
 ## Open Source & Builds
 
-| Project / Contribution | What It Is | Stack | Link |
+| Project / Contribution | What It Is & What I Worked On | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **horizon (OSS)** | Structure placement entity rotation & hanging entity parity fixes (`#20963`, `#20985`) | `Rust` | [View Commits →](https://github.com/SushantKhatriDev/horizon/commits?author=SushantKhatriDev) |
-| **PrismLauncher Fork** | Custom fork of Prism Launcher for local offline play with automated cross-platform builds | `C++` · `CMake` | [View Repo →](https://github.com/SushantKhatriDev/PrismLauncher-offline-mode) |
-| **Interstellar Nav Deck** | Interactive web navigation deck, audio welcome gate, and live workspace launcher | `TypeScript` · `HTML/CSS` | [Live Demo →](https://SushantKhatriDev.github.io) |
+| **horizon (`horizon-rust/horizon`)** | Vanilla 26.3 parity, worldgen & test harness work: spectator copper chest support (`#21050` / GitLab `!21050`, merged `ed74b088`), dead-player lifecycle parity (`#23631`), structure entity rotation/facing fixes (`#20985`, `#20963`), and dead-creative drop/harness work (`#21303` → `#23284` / `#23336`). See [`contributions.md`](contributions.md). | `Rust` · `Java` · `Python` | [PRs →](https://github.com/horizon-rust/horizon/pulls?q=is%3Apr+author%3ASushantKhatriDev) · [Commits →](https://github.com/horizon-rust/horizon/commits?author=SushantKhatriDev) · [GitLab !21050 →](https://gitlab.com/horizon-rust/horizon/-/merge_requests/21050/commits) |
+| **lightcraft (`storytold/lightcraft`)** | Catalog sorting performance optimization (`perf(catalog): precompute lowercase key when sorting by file name`, PR `#5074`) and Rust contributions | `Rust` | [PRs →](https://github.com/storytold/lightcraft/pulls?q=is%3Apr+author%3ASushantKhatriDev) · [Commits →](https://github.com/storytold/lightcraft/commits?author=SushantKhatriDev) |
+| **PrismLauncher Fork** | Custom fork of Prism Launcher for local play with prebuilt cross-platform binaries and automated builds | `C++` · `CMake` | [View Repo →](https://github.com/SushantKhatriDev/PrismLauncher-offline-mode) |
+| **Interstellar Nav Deck** | Interactive web navigation deck, rhythmic canvas starfield, Web Audio API synth gate, and live telemetry HUD | `TypeScript` · `JavaScript` · `HTML/CSS` | [Live Demo →](https://SushantKhatriDev.github.io) |
 | **Runexel** | AI agent orchestration pipelines, LLM tooling, and developer utilities | `Python` · `TypeScript` · `PostgreSQL` | [GitHub Org →](https://github.com/Runexel) |
 | **Sutomiuxe** | Game prototypes, custom gameplay mechanics, and interactive environments | `C++` · `Rust` · `SQLite` | [GitHub Org →](https://github.com/Sutomiuxe) |
 | **NexusFrag** | Collaborative web applications and community software releases | `TypeScript` · `JavaScript` | [GitHub Org →](https://github.com/NexusFrag) |
